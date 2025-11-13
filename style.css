@@ -1,0 +1,346 @@
+/* === Sidebar CoachPro Style === */
+.sidebar {
+  background: linear-gradient(180deg, #f3f7f9 0%, #eaf1f3 100%);
+  height: 100vh;
+  border-radius: 12px;
+  color: #2b3a42;
+  font-family: "Poppins", sans-serif;
+}
+
+.sidebar h4 {
+  font-weight: 600;
+  color: #1e2a30;
+}
+
+.sidebar .nav-link {
+  color: #6c757d;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #d9f0ff;
+  background-color: lightblue; 
+}
+
+.sidebar .nav-link.active {
+  background-color: lightblue; 
+  color: white;
+}
+
+.sidebar i {
+  font-size: 1.1rem;
+}
+body {
+  background-color: #f5f8fa;
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+.sidebar {
+  background: linear-gradient(180deg, #f3f7f9 0%, #eaf1f3 100%);
+  min-height: 100vh;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.navbar {
+  background: white !important;
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  color: #1d1d1d !important;
+}
+/* Sidebar bleu ciel */
+.nav.flex-column {
+  background-color: #87ceeb; /* bleu ciel */
+  padding: 20px;
+  border-radius: 10px;
+  min-height: 90vh;
+}
+
+/* Liens de la sidebar */
+.nav.flex-column .nav-link {
+  color: #fff;              /* texte blanc */
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+}
+
+/* Icônes dans la sidebar */
+.nav.flex-column .nav-link i {
+  color: #fff;              /* icônes blanches */
+  transition: transform 0.3s ease;
+}
+
+/* Hover animation */
+.nav.flex-column .nav-link:hover {
+ background-color: #add8e6;/* bleu plus vif */
+  transform: translateX(5px);
+  color: #fff;
+}
+
+.nav.flex-column .nav-link:hover i {
+  transform: rotate(20deg) scale(1.2);
+  color: #fff;
+}
+
+/* Item actif */
+.nav.flex-column .nav-link.active {
+ background-color: lightblue; 
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+  background-color: #e9f0f4;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .match-card {
+      background: #f9ffff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      max-width: 450px;
+      margin: 50px auto;
+    }
+
+    .match-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .match-header small {
+      color: #7a8a99;
+    }
+
+    .teams {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      text-align: center;
+    }
+
+    .team-logo {
+      width: 60px;
+      height: 60px;
+      background-color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .vs {
+      background: #f66;
+      color: white;
+      font-weight: bold;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+
+    .match-info {
+      text-align: center;
+      color: #5a6b7b;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    a.view-calendar {
+      color: #00a3d9;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    /* Couleurs globales */
+:root{
+  --card-bg: #e9f6f6;        /* fond carte extérieur */
+  --inner-bg: #f6fcfb;       /* encadré intérieur */
+  --accent-dark: #0f7b84;    /* couleur victoires (foncé) */
+  --accent-light: #cbeff0;   /* zone neutre / transition */
+  --loss: #f28a9a;           /* couleur défaites */
+  --muted: #9aa4b2;
+}
+
+/* page background (pour l'exemple) */
+.bg-page{
+  background: linear-gradient(180deg,#f3f6f8 0%, #eceff3 100%);
+  min-height: 100vh;
+}
+
+/* carte principale */
+.stat-card{
+  width: 720px;              /* adapte selon besoin */
+  max-width: 95%;
+  background: var(--card-bg);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(30,40,50,0.08);
+}
+
+/* lien view all */
+.view-all{
+  color: #2b9aa5;
+  text-decoration: none;
+}
+.view-all:hover{
+  text-decoration: underline;
+}
+
+/* conteneur interne */
+.stat-inner{
+  /* espace interne déjà géré dans HTML */
+}
+
+/* barre de progression segmentée : on empile les .progress-bar */
+.progress-seg {
+  background: rgba(255,255,255,0.45);
+  overflow: hidden;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.6);
+}
+
+/* segments */
+.progress-seg .progress-bar {
+  height: 100%;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* première partie (victoires) : dégradé teal foncé -> teal clair */
+.seg-win{
+  background: linear-gradient(90deg, var(--accent-dark), #1fa6b0);
+}
+
+/* nuls : petite zone claire (on laisse semi-transparente) */
+.seg-draw{
+  background: linear-gradient(90deg, var(--accent-light), #e9fafb);
+}
+
+/* défaites : rose */
+.seg-loss{
+  background: linear-gradient(90deg, #f6a3a8, var(--loss));
+}
+
+/* boîte blanche arrondie contenant les stats */
+.inner-box{
+  background: rgba(255,255,255,0.75);
+  border-radius: 12px;
+  margin-top: -6px; /* remonte légèrement pour effet d'encadrement */
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+/* style des colonnes de statistiques */
+.stat-col{
+  padding: 14px 8px;
+  border-right: 1px solid rgba(0,0,0,0.03);
+}
+.stat-col:last-child{
+  border-right: none;
+}
+.stat-label{
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.stat-value{
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 6px;
+  color: #222;
+}
+
+/* petites améliorations responsive */
+@media (max-width: 420px){
+  .stat-card{ padding: 14px; }
+  .stat-value{ font-size: 16px; }
+  .progress-seg{ height: 10px; }
+}
+/* === Stat Cards === */
+.stat-card {
+  background: #e6f0f8;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  background: #d9eaf7;
+  transform: translateY(-4px);
+}
+
+/* === Icons === */
+.icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border-radius: 50%;
+  margin: 0 auto;
+  font-size: 1.2rem;
+}
+
+/* === Color Variants === */
+.bg-purple { background: #a280ff; }
+.bg-pink { background: #ff6fae; }
+.bg-orange { background: #ffb347; }
+.bg-teal { background: #56c8d8; }
+
+/* === Typography === */
+.stat-card small {
+  font-size: 0.8rem;
+  letter-spacing: 0.05rem;
+}
+
+.stat-card h4 {
+  color: #222;
+}
+/* Sidebar overlay mobile */
+#sidebar {
+  position: fixed;      /* pour qu'elle se place au-dessus du contenu */
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 250px;         /* largeur du menu */
+  z-index: 1050;        /* au-dessus du contenu */
+  background-color: #fff;
+  transition: transform 0.3s ease;
+  transform: translateX(-100%); /* caché par défaut */
+}
+
+/* Quand la sidebar est active */
+#sidebar.show {
+  transform: translateX(0);
+}
+
+/* Overlay derrière la sidebar */
+#sidebar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  z-index: 1040;
+  display: none;
+}
+#sidebar-overlay.show {
+  display: block;
+}
